@@ -1,4 +1,7 @@
-## Hi there 👋
+## Salut! 👋
+
+My name's Skye and I really enjoy coding - even if I'm not great at it quite yet!
+I'm currently learning the Godot game engine and working on some small game projects.
 
 <!--
 **TheSkyeDev/TheSkyeDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
